@@ -1,0 +1,181 @@
+[
+  {
+    "slug": "ai-justice",
+    "name": "AI Justice",
+    "url": "https://aijustice-xdkmwyp4.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 2954,
+        "sha256": "ef746c26d9c919800ab3a146392ad26b247dc2b7e78bee65507dcbcd54b8046b"
+      },
+      {
+        "path": "assets/index-Bif2wFUq.css",
+        "bytes": 153915,
+        "sha256": "67acd618ce69b0e1225c04954fec48259e193ebc4a533085af6ca9c62cbbd741",
+        "status": 200
+      },
+      {
+        "path": "assets/index-CIlqZ3v0.js",
+        "bytes": 1479798,
+        "sha256": "d4a5e2e72946707109f18403c00e26732f96c120d0e789a60ddd2ca9632d338b",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "AI 主觀審案平台"
+  },
+  {
+    "slug": "ai-justice-2",
+    "name": "AI Justice 2",
+    "url": "https://aijustice-favgtytr.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 2954,
+        "sha256": "ffa21d401b1c3b3a1c96ecfdfcb461765a28bf3d29814cdb8b5ee04b0454338d"
+      },
+      {
+        "path": "assets/index-Bt4fQDNj.css",
+        "bytes": 151304,
+        "sha256": "4d85d3a997c0d41808d2d49ccc94db00c0cb107e824a751dd36697843b96c88f",
+        "status": 200
+      },
+      {
+        "path": "assets/index-CHnNCc2f.js",
+        "bytes": 1455195,
+        "sha256": "68be8b596aa1981fece9e0d3d28eab8dbdd43c566f390931a857a915e3280ec6",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "AI 主觀審案平台"
+  },
+  {
+    "slug": "whistleblow",
+    "name": "Whistleblow",
+    "url": "https://whistleblow-jempds7s.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 3052,
+        "sha256": "781b8e7b3eb3d69e25fe2347ec1cf9179e51aefd3074348ebb100870df96dd06"
+      },
+      {
+        "path": "assets/index-B_zDmuPj.css",
+        "bytes": 121159,
+        "sha256": "4649bb92dd8f1328e6c2f4173b6a095c3cf399e1a6af3b2de5fedba1b2490616",
+        "status": 200
+      },
+      {
+        "path": "assets/index-Fk5bXcWN.js",
+        "bytes": 451962,
+        "sha256": "25ac41c3afe37841ce801fa57c73dfd5e28324737e6b2e87dea6754a428f411e",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "一鍵爆料系統 (One-Click Whistleblower System)"
+  },
+  {
+    "slug": "baoliao-web",
+    "name": "爆料 Web",
+    "url": "https://baoliaoweb-uuwdbfww.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 2949,
+        "sha256": "0c48620548eb532e5da57b2f117b75380ca324aa59cdf962d7b128017216acb6"
+      },
+      {
+        "path": "assets/index-BrYVIbNW.js",
+        "bytes": 628449,
+        "sha256": "5ec00b432b217439bb823f60dc1abc119cd8dba530379eeed45da5795455645f",
+        "status": 200
+      },
+      {
+        "path": "assets/index-DjijHEWF.css",
+        "bytes": 120960,
+        "sha256": "94d72fcecad4449e247f59b69b75d5111860def98c36160c983f2e959850d9c4",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "專業爆料平台"
+  },
+  {
+    "slug": "judicial-ai",
+    "name": "Judicial AI",
+    "url": "https://judicialai-d6ijkbbe.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 2887,
+        "sha256": "b908cf591c08e6d762dd873a4c2ef7f804cb93df5db718a8e5670e3473b881d6"
+      },
+      {
+        "path": "assets/index-DVuXCYZD.css",
+        "bytes": 125461,
+        "sha256": "153a4e906500677ef67db44d39a5a5a23af34342b86d004f5bca280780fef181",
+        "status": 200
+      },
+      {
+        "path": "assets/index-zcGy_-Gu.js",
+        "bytes": 473668,
+        "sha256": "56e45c28adbc648c4a28c5b53b2dcd54a92c1b85588d9b1ee92e6b15d9e825d1",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "揭露司法官弊案平台"
+  },
+  {
+    "slug": "castle-rotat",
+    "name": "Castle Rotat",
+    "url": "https://castlerotat-xvmwcgpk.manus.space/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 3007,
+        "sha256": "e265f79fbc363218d84c8c1543135e1cf6c3f9aaa02ae2d9adf9b65226f8fb2e"
+      },
+      {
+        "path": "assets/index-CRxZO4fT.css",
+        "bytes": 126748,
+        "sha256": "f06c4f952e835572cf69b0a248bab7a80a608caeaccee73506a6f7d23673f647",
+        "status": 200
+      },
+      {
+        "path": "assets/index-DEBAKn5E.js",
+        "bytes": 484307,
+        "sha256": "f0349e1a4a19385a85c358059567af77c4e58fc8166561a0aa2b94bc9b71ed85",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "古堡輪動頁面 - 版權防護版"
+  },
+  {
+    "slug": "justice-kaifeng",
+    "name": "開封府申訴",
+    "url": "https://justice.28825252.xyz/",
+    "files": [
+      {
+        "path": "index.html",
+        "bytes": 367873,
+        "sha256": "757fe93c6e9e59147a0cf711caca7eda878703c5aa06018fc6e93478a26a9444"
+      },
+      {
+        "path": "assets/index-BloFxEH2.js",
+        "bytes": 365527,
+        "sha256": "46bd409c0bc066dbcbb35a8b3b3b94de11af2f0709c9554b717725b158c8664c",
+        "status": 200
+      }
+    ],
+    "status": 200,
+    "title": "開封府｜包大人受理冤案",
+    "asset_errors": [
+      "https://justice.28825252.xyz/assets/index-KHGW3sVz.css: IncompleteRead(114688 bytes read, 11438 more expected)"
+    ]
+  }
+]
